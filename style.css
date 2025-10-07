@@ -1,0 +1,537 @@
+/*Inicio do Header*/
+body img {
+
+    border-radius: 20px;
+
+}
+
+header {
+
+    background-color: #0b0808;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    margin: 0;
+    
+    
+
+}
+
+.icons_redes {
+
+    display: flex;
+    justify-content: space-between;
+    gap:5px;
+
+}
+
+.icons_redes img {
+
+    max-width: 35px;
+
+}
+
+.icons_redes img:hover{
+
+    transform: scale(1.05);
+
+}
+
+header p {
+
+    font-size: 20px;
+    color: white;
+    font: bold;
+}
+
+/*Fim do Header*/
+
+/* Inicio Titulo Psicologia Radical*/
+
+.psicoligia_title {
+
+    font-size: 50px;
+    font: bold;
+    padding: 10px;
+}
+
+.psicoligia_title:hover {
+
+    transform: scale(0.9);
+    transition: 0.6s;
+}
+
+/* Fim Titulo Psicologia Radical*/
+
+/* Inicio Titulo Nome*/
+.title_samuel {
+
+    font-size: 35px;
+    text-align: center;
+
+}
+/* Fim Titulo Nome*/
+
+/* Inicio Titulo Nome*/
+.logo_capa {
+
+    background-image: url("assets/imgens_projeto/capa.png");
+    height: 900px;
+    width: 850px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 20px;
+
+}
+
+.bem_vindo {
+
+    color: white;
+    font-size: 50px;
+    padding: 16px;
+    padding-top: 20px;
+   
+
+}
+
+.logo_capa p {
+
+    color: white;
+    padding: 16px;
+    padding-top: 380px;
+    font-size: 50px;
+    font: bold;
+
+}
+
+/*Quem somos*/
+
+.sobre_nos {
+
+    font-size: 45px;
+    text-align: center;
+    color: rgb(0, 0, 0);
+
+
+}
+
+.img_sobre_nos img {
+
+    height: 700px;
+    width: 900px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+
+.title_sobre_Nos {
+
+    text-align: center;
+    font-size: 25px;
+
+}   
+
+/*.itens_sobre_nos {
+
+    font-size: 25px;
+
+}*/
+
+.oque_fazemos {
+
+    font-size: 45px;
+    text-align: center;
+    color: rgb(0, 0, 0);
+}
+
+
+
+.img_oque_fazemos img {
+
+    height: 500px;
+    width: 900px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.title_oque_fazemos p {
+
+    text-align: center;
+    font-size: 25px;
+}
+
+.consultorias {
+
+    text-align: center;
+    font-size: 45px;
+    padding-top: 80px;
+    font-family: "Poppins", sans-serif;
+    color: rgb(0, 0, 0);
+}
+
+.section_consultoria img {
+    
+    width: 380px;
+    height: 380px;
+    border-radius: 100%;
+
+}
+
+.section_consultoria img:hover {
+
+    transform: scale(1.08);
+    transition: 0.7s;
+
+}
+
+.section_consultoria {
+
+    display: flex;
+    justify-content: space-between;
+    padding: 280px;
+    padding-top: 80px;
+    gap:80px;
+    padding-bottom: 10px;
+
+}
+
+.title_infancia {
+
+   padding: 30px;
+}
+
+.ajuste_itens {
+
+
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.ajuste_itens {
+
+    font-size: 20px;
+
+}
+
+.sobre_mim {
+
+    display: block;
+    justify-content: space-between;
+    padding: 280px;
+    gap: 20px;
+    padding-top: 20px;
+}
+
+.imagem_sobre_mim img {
+
+    width: 700px;
+    height: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    padding-top: 20px;
+    border-radius: 20px;
+}
+
+.text_sobre_mim p {
+
+    font-size: 20px;
+    text-align: center;
+} 
+
+.title_sobre_mim {
+
+    text-align: center;
+    font-size: 45px;
+    padding-top: 10px;
+    padding-bottom: 0px;
+    color: rgb(0, 0, 0);
+}
+
+.minha_formacao {
+
+    text-align: center;
+    font-size: 45px;
+    padding-bottom: 30px;
+    color: rgb(0, 0, 0);
+
+
+}
+
+.img_certificado img{
+
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+
+}
+
+.filosofia_trabalho {
+
+    text-align: center;
+    font-size: 45px;
+    padding-top: 60px;
+    color: rgb(0, 0, 0);
+
+}
+
+.img_filosofia img {
+
+    width: 900px;
+    height: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    padding-top: 20px;
+    border-radius: 10px;
+
+}
+
+.div_filosofia {
+
+    display: block;
+    justify-content: space-between;
+    padding: 280px;
+    gap: 20px;
+    padding-top: 20px;
+ 
+}
+
+.text_filosofia p {
+
+    font-size: 20px;
+    text-align: center;
+    
+}
+
+.footer_roda_pe {
+
+    background-color: #0b0808;
+    color: white;
+    width: 100%;
+    display: block;
+    text-align: center;
+    padding: 10px 10px 5px 5px;
+
+}
+
+.footer_roda_pe img {
+
+    width: 28px;
+}
+
+.footer_roda_pe img:hover {
+
+    transform: scale(1.50);
+    transition: 0.8s;
+}
+
+/*.div_img_redes {
+
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+
+}*/
+
+@media screen and (max-width: 1100px){
+
+    .psicoligia_title {
+
+        text-align: center;
+        font-size: 40px;
+
+    }
+    
+    .title_samuel {
+
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .bem_vindo {
+
+        font-size: 40px;
+    }
+
+    .logo_capa {
+
+        background-image: url("assets/imgens_projeto/capa_response.png");
+        height: 600px;
+        width: 350px;
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+
+    }
+    .logo_capa p {
+
+        font-size: 30px;
+        padding-top: 280px;
+    }
+
+
+    .sobre_nos {
+        
+        text-align: center;
+        font-size: 40px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        color: rgb(0, 0, 0);
+
+    }
+
+    .img_sobre_nos img {
+
+        width: 350px;
+        height: 350px;
+        margin-left: auto;
+        margin-right: auto;
+        border-radius: 10px;
+    }
+
+    .title_sobre_Nos p {
+
+        font-size: 16px;
+        text-align:center;
+        padding-left: 10px;
+    
+    }
+
+    .oque_fazemos {
+
+        text-align: center;
+        font-size: 40px;
+        color: rgb(0, 0, 0);
+
+    }
+
+    .img_oque_fazemos img {
+
+        width: 350px;
+        height: 350px;
+        border-radius: 10px;
+
+    }
+
+    .title_oque_fazemos p {
+
+        font-size: 16px;
+        text-align:center;
+        padding-left: 10px;
+
+    }
+
+    .consultorias {
+ 
+        text-align: center;
+        font-size: 30px;
+        padding-top: 20px;
+        padding-bottom: 10px;
+        color: rgb(0, 0, 0);
+
+    }
+
+    .section_consultoria {
+
+        display: block;
+        align-items:center;
+        padding: 0;
+        padding-top: 25px;
+    }
+
+    .section_consultoria img{
+
+        width: 350px;
+        height: 350px;
+        margin-left: auto;
+        margin-right: auto;
+        border-radius: 10px;
+
+    }
+
+    .ajuste_itens p {
+
+        font-size: 16px;
+        text-align:center;
+        padding-left: 10px;
+
+    }
+
+    .title_sobre_mim {
+
+        text-align: center;
+        font-size: 40px;
+        color: rgb(0, 0, 0);
+    }
+
+    .text_sobre_mim p {
+
+        font-size: 16px;
+        text-align:center;
+        padding-left: 10px;
+
+    }
+    .imagem_sobre_mim img {
+
+        width: 350px;
+        height: 350px;
+        margin-left: auto;
+        margin-right: auto;
+        border-radius: 10px;
+    
+    }
+
+
+    .minha_formacao {
+
+        text-align: center;
+        font-size: 40px;
+        padding-bottom: 5px;
+        color: rgb(0, 0, 0);
+
+    }
+
+    .img_certificado img {
+
+        width: 350px;
+        height: 350px;
+        text-align: center;
+        border-radius: 10px;
+        padding-bottom: 5px;
+
+    }
+    .filosofia_trabalho {
+
+        text-align: center;
+        font-size: 40px;
+        padding-top: 5px;
+        color: rgb(0, 0, 0);
+
+    }
+
+    .img_filosofia img {
+
+        width: 350px;
+        height: 350px;
+        margin-left: auto;
+        margin-right: auto;
+        border-radius: 10px;
+    }
+
+
+    .text_filosofia p {
+
+        font-size: 16px;
+        text-align:center;
+        padding-left: 10px;
+
+    }
+}
